@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "tr-c1-day27-s01",
+   "fr": "Buruk bir sevinç kapladı içimi.",
+   "ar": "فرحة ممزوجة بمرارة ملت قلبي",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "tr-c1-day27-s02",
+   "fr": "Tarifsiz bir özlem duyuyorum memleketime.",
+   "ar": "حاسس باشتياق ميتوصفش لبلدي",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "tr-c1-day27-s03",
+   "fr": "İçimde adını koyamadığım bir huzursuzluk var.",
+   "ar": "جوايا قلق مش عارف أسميه",
+   "bytes": 24192
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "tr-c1-day27-s04",
+   "fr": "Sevinci gözlerinden okunuyordu.",
+   "ar": "فرحته كانت بتتقرا من عينيه",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "tr-c1-day27-s05",
+   "fr": "Derin bir hayal kırıklığı yaşadı ama belli etmedi.",
+   "ar": "عاش خيبة أمل عميقة بس ما بينش",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "tr-c1-day27-s06",
+   "fr": "Şükran duygusu insanı olgunlaştırır.",
+   "ar": "شعور الامتنان بينضج الإنسان",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "tr-c1-day27-s07",
+   "fr": "Heyecanla karışık bir korku sardı onu.",
+   "ar": "خوف مخلوط بحماس لفه",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "tr-c1-day27-s08",
+   "fr": "Yılların özlemi bir sarılmayla dindi.",
+   "ar": "اشتياق السنين هدى بعناق واحد",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "tr-c1-day27-s09",
+   "fr": "Mahcubiyetinden kızardı.",
+   "ar": "خجل منه وحمر وشه",
+   "bytes": 14592
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "tr-c1-day27-s10",
+   "fr": "Gururla mutluluğu aynı anda yaşadı.",
+   "ar": "عاش الفخر والسعادة في نفس اللحظة",
+   "bytes": 20544
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "tr-c1-day27-s11",
+   "fr": "Hüzünlü ama umutluydu.",
+   "ar": "كان حزين بس متفائل",
+   "bytes": 14784
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "tr-c1-day27-s12",
+   "fr": "Kırgınlığı ses tonundan anlaşılıyordu.",
+   "ar": "زعله كان باين من نبرة صوته",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "tr-c1-day27-s13",
+   "fr": "Merakı endişesine galip geldi.",
+   "ar": "فضوله غلب قلقه",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "tr-c1-day27-s14",
+   "fr": "İçinde ukde kalmıştı söyleyemedikleri.",
+   "ar": "اللي ما قدرش يقوله فضل حسرة في قلبه",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "tr-c1-day27-s15",
+   "fr": "Rahatlamış bir tebessümle baktı yüzüme.",
+   "ar": "بصلي في وشي بابتسامة مرتاحة",
+   "bytes": 20544
+  }
+ ]
+}
