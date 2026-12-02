@@ -1,0 +1,104 @@
+{
+ "level": "c1",
+ "day": 24,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "tr-c1-day24-s01",
+   "fr": "Enformasyon kirliliği çağımızın vebası gerçekten.",
+   "ar": "تلوث المعلومات فعلاً وبا عصرنا",
+   "bytes": 25728
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "tr-c1-day24-s02",
+   "fr": "Doğrulama platformları dezenformasyonla savaşıyor ama yetmiyor.",
+   "ar": "منصات التحقق بتحارب التضليل بس مش كفاية",
+   "bytes": 34944
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "tr-c1-day24-s03",
+   "fr": "Derin sahtecilik gerçekle kurguyu karıştırıyor artık.",
+   "ar": "التزييف العميق بقى بيخلط الحقيقة بالتمثيل",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "tr-c1-day24-s04",
+   "fr": "Kesinlikle. Sen tez savunmana hazırlanıyor musun?",
+   "ar": "أكيد. إنت بتجهز لمناقشة الرسالة؟",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "tr-c1-day24-s05",
+   "fr": "Evet, akademik yolculuğun zirvesi olacak benim için.",
+   "ar": "أيوه، هتبقى قمة المشوار الأكاديمي بالنسبالي",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "tr-c1-day24-s06",
+   "fr": "Hayat boyu öğrenme önemli, ben de sertifika programına başladım.",
+   "ar": "التعلم مدى الحياة مهم، أنا كمان بدأت برنامج شهادة",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "tr-c1-day24-s07",
+   "fr": "Aferin. Kolektif hafıza toplumları bir arada tutar, senin araştırman da öyle bir şey.",
+   "ar": "برافو. الذاكرة الجماعية بتمسك المجتمعات مع بعض، وبحثك حاجة زي كده",
+   "bytes": 43392
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "tr-c1-day24-s08",
+   "fr": "Geçmişle yüzleşmek olgunluk ister, onu işliyorum.",
+   "ar": "مواجهة الماضي محتاجة نضج، أنا بشتغل على ده",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "tr-c1-day24-s09",
+   "fr": "Tarih tekerrür etmez ama benzerlikler gösterir.",
+   "ar": "التاريخ مش بيتكرر بس فيه تشابهات",
+   "bytes": 30144
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "tr-c1-day24-s10",
+   "fr": "Doğru. Ha, bu hafta müzede anma töreni var.",
+   "ar": "صح. آه، الأسبوع ده فيه احتفال ذكرى في المتحف",
+   "bytes": 31104
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "tr-c1-day24-s11",
+   "fr": "Gidelim, kültürel miras kimliğimizin temelidir.",
+   "ar": "نروح، التراث الحضاري أساس هويتنا",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "tr-c1-day24-s12",
+   "fr": "Tamamdır, haberleşiriz.",
+   "ar": "تمام، نتواصل",
+   "bytes": 15168
+  }
+ ]
+}
