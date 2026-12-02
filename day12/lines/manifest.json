@@ -1,0 +1,104 @@
+{
+ "level": "c1",
+ "day": 12,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "tr-c1-day12-s01",
+   "fr": "Faiz artırımı piyasaları nasıl etkiledi sence?",
+   "ar": "رفع الفايدة أثر إزاي على الأسواق في رأيك؟",
+   "bytes": 26304
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "tr-c1-day12-s02",
+   "fr": "Yatırımcılar temkinli davranıyor ama ihracat rakamları rekor kırdı.",
+   "ar": "المستثمرين حذرين بس أرقام الصادرات كسرت القياسي",
+   "bytes": 34944
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "tr-c1-day12-s03",
+   "fr": "Küresel piyasalardaki belirsizlik bizi de etkiliyor.",
+   "ar": "عدم اليقين في الأسواق العالمية بيأثر علينا كمان",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "tr-c1-day12-s04",
+   "fr": "Kesinlikle. Bu arada sözleşmenin feshi yazılı bildirimle oluyormuş.",
+   "ar": "أكيد. بالمناسبة، بيقولوا فسخ العقد بيتم بإخطار مكتوب",
+   "bytes": 37248
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "tr-c1-day12-s05",
+   "fr": "Biliyorum, avukatımla konuştum. Marka tescilimiz on yıl korunuyor.",
+   "ar": "عارف، كلمت المحامي بتاعي. تسجيل علامتنا التجارية محمي عشر سنين",
+   "bytes": 37248
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "tr-c1-day12-s06",
+   "fr": "İyi haber. Sağlık çalışanları da zor koşullarda, haberleri izledin mi?",
+   "ar": "خبر كويس. العاملين في الصحة كمان في ظروف صعبة، تابعت الأخبار؟",
+   "bytes": 36288
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "tr-c1-day12-s07",
+   "fr": "Evet. Sağlık hizmetlerine erişim temel bir hak olmalı.",
+   "ar": "أيوه. الوصول للخدمات الصحية لازم يكون حق أساسي",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "tr-c1-day12-s08",
+   "fr": "Ruh sağlığı da en az beden sağlığı kadar önemli.",
+   "ar": "والصحة النفسية مهمة زي صحة الجسم",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "tr-c1-day12-s09",
+   "fr": "Doğru. Stres modern yaşamın en büyük düşmanı.",
+   "ar": "صح. الضغط النفسي أكبر عدو للحياة العصرية",
+   "bytes": 31104
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "tr-c1-day12-s10",
+   "fr": "Spor alışkanlığı toplumsal kültüre dönüşmeli.",
+   "ar": "عادة الرياضة لازم تبقى ثقافة مجتمعية",
+   "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "tr-c1-day12-s11",
+   "fr": "Haklısın. Hafta sonu yürüyüşe çıkalım mı?",
+   "ar": "معاك حق. نطلع مشي أجازة الأسبوع؟",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "tr-c1-day12-s12",
+   "fr": "Süper fikir, bekliyorum.",
+   "ar": "فكرة جميلة، مستني",
+   "bytes": 16512
+  }
+ ]
+}
