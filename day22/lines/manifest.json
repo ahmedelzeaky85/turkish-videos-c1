@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "tr-c1-day22-s01",
+   "fr": "Sanat, toplumun nabzını tutar.",
+   "ar": "الفن بيقيس نبض المجتمع",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "tr-c1-day22-s02",
+   "fr": "Çağdaş sanat izleyiciyi düşünmeye zorluyor.",
+   "ar": "الفن المعاصر بيخلي المشاهد يفكر",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "tr-c1-day22-s03",
+   "fr": "Kültürel çeşitlilik toplumun zenginliğidir.",
+   "ar": "التنوع الثقافي غنى المجتمع",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "tr-c1-day22-s04",
+   "fr": "Bağımsız sinema ana akıma alternatif sunuyor.",
+   "ar": "السينما المستقلة بتقدم بديل للسائد",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "tr-c1-day22-s05",
+   "fr": "Sanatın piyasa değeri estetik değerini gölgelememeli.",
+   "ar": "قيمة الفن السوقية ما المفروضش تغطي على قيمته الجمالية",
+   "bytes": 30144
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "tr-c1-day22-s06",
+   "fr": "Kültür politikaları sanatın geleceğini belirler.",
+   "ar": "السياسات الثقافية بتحدد مستقبل الفن",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "tr-c1-day22-s07",
+   "fr": "Restorasyon, tarihe duyulan saygıdır.",
+   "ar": "الترميم احترام للتاريخ",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "tr-c1-day22-s08",
+   "fr": "Geleneksel el sanatları yok olma tehlikesiyle karşı karşıya.",
+   "ar": "الحرف التقليدية مهددة بالاختفا",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "tr-c1-day22-s09",
+   "fr": "Sanat eğitimi yaratıcı düşünceyi besler.",
+   "ar": "التعليم الفني بيغذي التفكير الإبداعي",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "tr-c1-day22-s10",
+   "fr": "Bienal şehri sanatla buluşturuyor.",
+   "ar": "البينالي بيقرب المدينة من الفن",
+   "bytes": 18432
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "tr-c1-day22-s11",
+   "fr": "Popüler kültür de üzerinde düşünülmeyi hak ediyor.",
+   "ar": "الثقافة الشعبية كمان بتستاهل نفكر فيها",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "tr-c1-day22-s12",
+   "fr": "Sanatçının özgürlüğü eserinin kalitesini belirler.",
+   "ar": "حرية الفنان بتحدد جودة عمله",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "tr-c1-day22-s13",
+   "fr": "Opera ve bale evrensel sanat dilleridir.",
+   "ar": "الأوبرا والباليه لغات فنية عالمية",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "tr-c1-day22-s14",
+   "fr": "Kültürel diplomasi ülkeleri yakınlaştırıyor.",
+   "ar": "الدبلوماسية الثقافية بتقرب الدول من بعض",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "tr-c1-day22-s15",
+   "fr": "Sanat, söylenemeyeni söyleme biçimidir.",
+   "ar": "الفن طريقة نقول بيها اللي مش بيتقال",
+   "bytes": 22272
+  }
+ ]
+}

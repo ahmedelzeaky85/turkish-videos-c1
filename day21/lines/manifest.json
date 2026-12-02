@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "tr-c1-day21-s01",
+   "fr": "Kolektif hafıza toplumları bir arada tutar.",
+   "ar": "الذاكرة الجماعية بتمسك المجتمعات مع بعض",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "tr-c1-day21-s02",
+   "fr": "Tarih, kazananların gözünden yazılır çoğu zaman.",
+   "ar": "التاريخ كتير بيتكتب من وجهة نظر المنتصرين",
+   "bytes": 26112
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "tr-c1-day21-s03",
+   "fr": "Arşiv belgeleri tarihin tanıklarıdır.",
+   "ar": "وثايق الأرشيف شهود التاريخ",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "tr-c1-day21-s04",
+   "fr": "Soykırım müzesi sessiz ama güçlü bir ders veriyor.",
+   "ar": "المتحف بيدي درس صامت بس قوي",
+   "bytes": 27264
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "tr-c1-day21-s05",
+   "fr": "Tarihî şahsiyetler zamanının ürünüdür.",
+   "ar": "الشخصيات التاريخية نتاج عصرها",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "tr-c1-day21-s06",
+   "fr": "Sözlü tarih çalışmaları kaybolan sesleri kaydediyor.",
+   "ar": "دراسات التاريخ الشفهي بتسجل الأصوات اللي بتضيع",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "tr-c1-day21-s07",
+   "fr": "Her dönemin kendi doğruları vardı.",
+   "ar": "كل عصر كان له حقايقه",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "tr-c1-day21-s08",
+   "fr": "Tarih tekerrür etmez ama benzerlikler gösterir.",
+   "ar": "التاريخ مش بيتكرر، بس فيه تشابهات",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "tr-c1-day21-s09",
+   "fr": "Anma törenleri unutturmamak için yapılır.",
+   "ar": "احتفالات الذكرى بتتعمل علشان ما ننساش",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "tr-c1-day21-s10",
+   "fr": "Kültürel miras kimliğimizin temelidir.",
+   "ar": "التراث الحضاري أساس هويتنا",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "tr-c1-day21-s11",
+   "fr": "Tarih bilinci olmayan toplumlar savrulur.",
+   "ar": "المجتمعات اللي مفيهاش وعي تاريخي بتتشتت",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "tr-c1-day21-s12",
+   "fr": "Geçmişle yüzleşmek olgunluk ister.",
+   "ar": "مواجهة الماضي محتاجة نضج",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "tr-c1-day21-s13",
+   "fr": "Tarih kitapları dönemin bakış açısını yansıtır.",
+   "ar": "كتب التاريخ بتعكس وجهة نظر عصرها",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "tr-c1-day21-s14",
+   "fr": "Mübadele yılları iki halkın da hafızasında iz bıraktı.",
+   "ar": "سنين التبادل سابت أثر في ذاكرة الشعبين",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "tr-c1-day21-s15",
+   "fr": "Unutmak bazen affetmekten daha zordur.",
+   "ar": "النسيان أحياناً أصعب من المسامحة",
+   "bytes": 24192
+  }
+ ]
+}
