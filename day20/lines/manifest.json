@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "tr-c1-day20-s01",
+   "fr": "Üniversiteler bilgi üretim merkezleridir.",
+   "ar": "الجامعات مراكز إنتاج المعرفة",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "tr-c1-day20-s02",
+   "fr": "Akademik özgürlük üniversitenin olmazsa olmazıdır.",
+   "ar": "الحرية الأكاديمية مش ممكن الجامعة تستغنى عنها",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "tr-c1-day20-s03",
+   "fr": "Lisansüstü eğitim uzmanlaşma sağlar.",
+   "ar": "الدراسات العليا بتدي تخصص",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "tr-c1-day20-s04",
+   "fr": "Öğretim üyesi yetiştirmek uzun bir süreçtir.",
+   "ar": "إعداد عضو هيئة تدريس عملية طويلة",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "tr-c1-day20-s05",
+   "fr": "Üniversite sanayi işbirliği inovasyonu hızlandırıyor.",
+   "ar": "تعاون الجامعة مع الصناعة بيسرع الابتكار",
+   "bytes": 27264
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "tr-c1-day20-s06",
+   "fr": "Öğrenci değişim programları ufuk açıyor.",
+   "ar": "برامج تبادل الطلبة بتفتح آفاق",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "tr-c1-day20-s07",
+   "fr": "Akademik yayın baskısı kaliteyi düşürüyor.",
+   "ar": "ضغط النشر الأكاديمي بيقلل الجودة",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "tr-c1-day20-s08",
+   "fr": "Açık erişim dergileri bilgiyi demokratikleştiriyor.",
+   "ar": "مجلات الوصول المفتوح بتخلي المعرفة متاحة للكل",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "tr-c1-day20-s09",
+   "fr": "Üniversite sıralamaları tek başına ölçüt olmamalı.",
+   "ar": "تصنيفات الجامعات ما المفروضش تكون المعيار الوحيد",
+   "bytes": 25152
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "tr-c1-day20-s10",
+   "fr": "Hayat boyu öğrenme kavramı giderek önem kazanıyor.",
+   "ar": "مفهوم التعلم مدى الحياة بيزيد أهمية",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "tr-c1-day20-s11",
+   "fr": "Tez savunması akademik yolculuğun zirvesidir.",
+   "ar": "مناقشة الرسالة قمة المشوار الأكاديمي",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "tr-c1-day20-s12",
+   "fr": "Mühendislik eğitimi uygulamayla güçlenir.",
+   "ar": "تعليم الهندسة بيتقوى بالتطبيق",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "tr-c1-day20-s13",
+   "fr": "Bilimsel araştırmaya ayrılan pay artırılmalı.",
+   "ar": "لازم زيادة النصيب المخصص للبحث العلمي",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "tr-c1-day20-s14",
+   "fr": "Diploma tek başına yeterli değil, beceri önemli.",
+   "ar": "الشهادة لوحدها مش كفاية، المهارة هي المهمة",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "tr-c1-day20-s15",
+   "fr": "Kampüs hayatı kişisel gelişimin parçasıdır.",
+   "ar": "حياة الحرم الجامعي جزء من التطور الشخصي",
+   "bytes": 24384
+  }
+ ]
+}
