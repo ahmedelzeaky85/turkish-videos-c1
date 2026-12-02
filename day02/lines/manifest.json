@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-c1-day02-s01",
+   "fr": "Toplantının ertelenmesi herkesi şaşırttı.",
+   "ar": "تأجيل الاجتماع فاجأ الكل",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-c1-day02-s02",
+   "fr": "Onun bu konudaki bilgisine güveniyorum.",
+   "ar": "واثق في معلوماته في الموضوع ده",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-c1-day02-s03",
+   "fr": "Başarısızlığının sebebini kimse bilmiyor.",
+   "ar": "محدش يعرف سبب فشله",
+   "bytes": 23808
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-c1-day02-s04",
+   "fr": "Kararın doğruluğu tartışılmaya açık.",
+   "ar": "صحة القرار قابلة للنقاش",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-c1-day02-s05",
+   "fr": "Şehrin güzelliği her yıl turist çekiyor.",
+   "ar": "جمال المدينة بيجذب سياح كل سنة",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-c1-day02-s06",
+   "fr": "Projenin tamamlanması iki yıl sürdü.",
+   "ar": "إتمام المشروع خد سنتين",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-c1-day02-s07",
+   "fr": "Haberin doğruluğundan emin olmadan paylaşmadım.",
+   "ar": "ما نشرتش الخبر قبل ما أتأكد من صحته",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-c1-day02-s08",
+   "fr": "Yaşanan zorluklara rağmen umudunu kaybetmedi.",
+   "ar": "رغم الصعوبات اللي حصلت، ما فقدش الأمل",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-c1-day02-s09",
+   "fr": "Sorunun çözümü için yeni bir yöntem önerdi.",
+   "ar": "اقترح طريقة جديدة لحل المشكلة",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-c1-day02-s10",
+   "fr": "Bu davranışının sonuçlarına katlanacak.",
+   "ar": "هيتحمل نتايج التصرف ده",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "tr-c1-day02-s11",
+   "fr": "Filmin sonundaki sürpriz herkesi etkiledi.",
+   "ar": "المفاجأة في آخر الفيلم أثرت في الكل",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "tr-c1-day02-s12",
+   "fr": "Şirketin büyümesi beklenenden hızlı oldu.",
+   "ar": "نمو الشركة كان أسرع من المتوقع",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "tr-c1-day02-s13",
+   "fr": "Önerinin kabul edilmesi uzun sürdü.",
+   "ar": "قبول الاقتراح خد وقت طويل",
+   "bytes": 20544
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "tr-c1-day02-s14",
+   "fr": "Düzenli çalışmanın faydası tartışılmaz.",
+   "ar": "فايدة الشغل المنتظم مفيهاش كلام",
+   "bytes": 21312
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "tr-c1-day02-s15",
+   "fr": "Yasanın yürürlüğe girmesiyle her şey değişti.",
+   "ar": "كل حاجة اتغيرت مع دخول القانون حيز التنفيذ",
+   "bytes": 24768
+  }
+ ]
+}
