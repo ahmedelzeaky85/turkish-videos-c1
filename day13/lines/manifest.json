@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "tr-c1-day13-s01",
+   "fr": "Toplumsal uzlaşı olmadan kalıcı çözüm zor.",
+   "ar": "من غير توافق مجتمعي، الحل الدائم صعب",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "tr-c1-day13-s02",
+   "fr": "Sivil toplum kuruluşları demokrasinin sigortasıdır.",
+   "ar": "منظمات المجتمع المدني ضمانة الديمقراطية",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "tr-c1-day13-s03",
+   "fr": "Seçmenin iradesi sandıkta tecelli eder.",
+   "ar": "إرادة الناخب بتظهر في الصندوق",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "tr-c1-day13-s04",
+   "fr": "Yerel yönetimler vatandaşa en yakın kamu birimidir.",
+   "ar": "الإدارة المحلية أقرب جهة حكومية للمواطن",
+   "bytes": 28992
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "tr-c1-day13-s05",
+   "fr": "Siyasi kutuplaşma toplumsal dokuyu zedeliyor.",
+   "ar": "الاستقطاب السياسي بيهز نسيج المجتمع",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "tr-c1-day13-s06",
+   "fr": "Şeffaf yönetim güven inşa eder.",
+   "ar": "الإدارة الشفافة بتبني الثقة",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "tr-c1-day13-s07",
+   "fr": "Kamu kaynaklarının doğru kullanımı denetlenmeli.",
+   "ar": "لازم مراقبة الاستخدام الصحيح للموارد العامة",
+   "bytes": 26112
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "tr-c1-day13-s08",
+   "fr": "Gençlerin karar mekanizmalarında yer alması önemli.",
+   "ar": "مهم إن الشباب ياخد مكان في مراكز القرار",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "tr-c1-day13-s09",
+   "fr": "Anayasa değişikliği geniş mutabakat gerektirir.",
+   "ar": "تعديل الدستور محتاج توافق واسع",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "tr-c1-day13-s10",
+   "fr": "Toplumsal barış diyalogla güçlenir.",
+   "ar": "السلام المجتمعي بيتقوى بالحوار",
+   "bytes": 22272
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "tr-c1-day13-s11",
+   "fr": "Yolsuzlukla mücadele kararlılık ister.",
+   "ar": "محاربة الفساد محتاجة إرادة قوية",
+   "bytes": 21312
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "tr-c1-day13-s12",
+   "fr": "Seçim barajı temsil adaleti açısından tartışmalı.",
+   "ar": "الحاجز الانتخابي مثير للجدل من ناحية عدالة التمثيل",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "tr-c1-day13-s13",
+   "fr": "Kadın temsiliyeti her alanda artırılmalı.",
+   "ar": "لازم زيادة تمثيل الستات في كل المجالات",
+   "bytes": 20544
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "tr-c1-day13-s14",
+   "fr": "Azınlık hakları demokrasinin ölçütüdür.",
+   "ar": "حقوق الأقليات معيار الديمقراطية",
+   "bytes": 21312
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "tr-c1-day13-s15",
+   "fr": "Vatandaşlık bilinci okulda kazandırılmalı.",
+   "ar": "وعي المواطنة لازم يتعلم في المدرسة",
+   "bytes": 22848
+  }
+ ]
+}
