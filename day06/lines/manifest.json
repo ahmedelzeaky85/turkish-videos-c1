@@ -1,0 +1,104 @@
+{
+ "level": "c1",
+ "day": 6,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "tr-c1-day06-s01",
+   "fr": "Toplantı ertelenmiş, duydun mu?",
+   "ar": "الاجتماع اتأجل، سمعت؟",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "tr-c1-day06-s02",
+   "fr": "Evet, söz konusu rapor hâlâ inceleniyormuş.",
+   "ar": "أيوه، بيقولوا التقرير المذكور لسه بيتفحص",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "tr-c1-day06-s03",
+   "fr": "Her ne kadar zor olsa da bu projeyi bitirmeliyiz.",
+   "ar": "حتى لو صعبة، لازم نخلص المشروع ده",
+   "bytes": 27072
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "tr-c1-day06-s04",
+   "fr": "Kısmen haklısın ama durum o kadar basit değil.",
+   "ar": "معاك حق جزئياً، بس الموضوع مش بالبساطة دي",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "tr-c1-day06-s05",
+   "fr": "İtiraf etmek gerekirse ben de tereddütlüyüm.",
+   "ar": "لازم أعترف إني أنا كمان متردد",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "tr-c1-day06-s06",
+   "fr": "Zamanında haber verseydin, bunca sorun yaşanmazdı.",
+   "ar": "لو كنت بلغتني بدري، المشاكل دي ما كانتش حصلت",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "tr-c1-day06-s07",
+   "fr": "Haklısın, özrümü kabul et. Bu fırsat kapıya dayandı, kaçırmayalım.",
+   "ar": "معاك حق، اقبل اعتذاري. الفرصة على الباب، ما نضيعهاش",
+   "bytes": 36288
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "tr-c1-day06-s08",
+   "fr": "Tamam. Ama çalıştıkça başarı kaçınılmaz olur, unutma.",
+   "ar": "تمام. بس فاكر إن كل ما نشتغل أكتر، النجاح بيبقى محتوم",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "tr-c1-day06-s09",
+   "fr": "Kesinlikle. Başvurular cuma gününe kadar teslim edilmeliymiş.",
+   "ar": "أكيد. وبيقولوا الطلبات لازم تتسلم لحد يوم الجمعة",
+   "bytes": 34368
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "tr-c1-day06-s10",
+   "fr": "Ben hazırladım bile. Eline su dökemezsin bu işte.",
+   "ar": "أنا جهزت خلاص. مفيش حد يقارن بيك في الشغلانة دي",
+   "bytes": 25728
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "tr-c1-day06-s11",
+   "fr": "Öyle deme, herkes elinden geleni yaptı.",
+   "ar": "ما تقولش كده، الكل عمل اللي عليه",
+   "bytes": 21312
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "tr-c1-day06-s12",
+   "fr": "Doğru söylüyorsun. Görüşürüz o zaman.",
+   "ar": "كلامك صح. يبقى نتقابل",
+   "bytes": 17664
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "tr-c1-day05-s01",
+   "fr": "Bu haber bardağı taşıran son damla oldu.",
+   "ar": "الخبر ده كان القشة اللي قصمت ضهر البعير",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "tr-c1-day05-s02",
+   "fr": "Onun sözlerine kulak asmamak lazım.",
+   "ar": "لازم ما ناخدش كلامه في الاعتبار",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "tr-c1-day05-s03",
+   "fr": "Herkes elinden geleni yaptı ama olmadı.",
+   "ar": "الكل عمل اللي عليه بس ما نفعش",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "tr-c1-day05-s04",
+   "fr": "Zor günler geride kaldı, artık önümüze bakalım.",
+   "ar": "الأيام الصعبة خلصت، خلينا نبص لقدام",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "tr-c1-day05-s05",
+   "fr": "O konuyu kurcalama, yaranın üstüne tuz basma.",
+   "ar": "ما تحكش في الموضوع ده، ما ترشش ملح على الجرح",
+   "bytes": 24768
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "tr-c1-day05-s06",
+   "fr": "Eline su dökemez bu işte.",
+   "ar": "مفيش حد يقدر يقارن بيه في الشغلانة دي",
+   "bytes": 16128
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "tr-c1-day05-s07",
+   "fr": "Başı dertten kurtulmuyor.",
+   "ar": "مش فاضي من المشاكل",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "tr-c1-day05-s08",
+   "fr": "Bu fırsat kapıya dayandı, kaçırmayalım.",
+   "ar": "الفرصة دي على الباب، ما نضيعهاش",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "tr-c1-day05-s09",
+   "fr": "Gözümüz gibi bakıyoruz bu projeye.",
+   "ar": "بنرعى المشروع ده زي عيوننا",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "tr-c1-day05-s10",
+   "fr": "Kalbi altın gibi bir insandır.",
+   "ar": "إنسان قلبه زي الدهب",
+   "bytes": 18048
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "tr-c1-day05-s11",
+   "fr": "Bu haber ağzımızı açık bıraktı.",
+   "ar": "الخبر ده خلانا واقفين فمنا مفتوح",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "tr-c1-day05-s12",
+   "fr": "Zaman su gibi akıp geçiyor.",
+   "ar": "الوقت بيمشي زي المية",
+   "bytes": 19392
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "tr-c1-day05-s13",
+   "fr": "Onun yardımıyla işimiz rast gitti.",
+   "ar": "بمساعدته شغلنا مشي على ما يرام",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "tr-c1-day05-s14",
+   "fr": "Her şeyin bir bedeli vardır.",
+   "ar": "كل حاجة ليها ثمن",
+   "bytes": 15168
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "tr-c1-day05-s15",
+   "fr": "Sabır acıdır ama meyvesi tatlıdır.",
+   "ar": "الصبر مر بس ثمرته حلوة",
+   "bytes": 21312
+  }
+ ]
+}
