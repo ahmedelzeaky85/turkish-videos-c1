@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "tr-c1-day04-s01",
+   "fr": "Kısmen haklısın ama durum o kadar basit değil.",
+   "ar": "معاك حق جزئياً، بس الموضوع مش بالبساطة دي",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "tr-c1-day04-s02",
+   "fr": "Bir bakıma doğru söylüyorsun.",
+   "ar": "من ناحية ما إنت كلامك صح",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "tr-c1-day04-s03",
+   "fr": "Açıkçası bu karardan pek memnun değilim.",
+   "ar": "بصراحة مش راضي قوي عن القرار ده",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "tr-c1-day04-s04",
+   "fr": "Genel olarak olumlu bakıyorum ama çekincelerim var.",
+   "ar": "عموماً شايفها إيجابية بس عندي تحفظات",
+   "bytes": 27264
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "tr-c1-day04-s05",
+   "fr": "Aslına bakarsan ben de aynı şeyi düşünüyordum.",
+   "ar": "لو بصيت للحقيقة، أنا كمان كنت فاكر نفس الحاجة",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "tr-c1-day04-s06",
+   "fr": "Tam olarak öyle değil ama yaklaşık olarak doğru.",
+   "ar": "مش بالظبط كده، بس تقريباً صح",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "tr-c1-day04-s07",
+   "fr": "İtiraf etmek gerekirse sonuç beni şaşırttı.",
+   "ar": "لازم أعترف إن النتيجة فاجأتني",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "tr-c1-day04-s08",
+   "fr": "Bir dereceye kadar katılıyorum sana.",
+   "ar": "متفق معاك لحد ما",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "tr-c1-day04-s09",
+   "fr": "Kesin konuşmak için erken, bekleyip görelim.",
+   "ar": "بدري نحكم بشكل قاطع، نستنى ونشوف",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "tr-c1-day04-s10",
+   "fr": "Her şey hesaba katılırsa karar mantıklı görünüyor.",
+   "ar": "لو حسبنا كل حاجة، القرار باين منطقي",
+   "bytes": 23232
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "tr-c1-day04-s11",
+   "fr": "Şahsen ben bu işin içinde olmak istemem.",
+   "ar": "شخصياً مش حابب أكون طرف في الموضوع ده",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "tr-c1-day04-s12",
+   "fr": "Objektif bakarsak iki taraf da hatalı.",
+   "ar": "لو بصينا بموضوعية، الطرفين غلطانين",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "tr-c1-day04-s13",
+   "fr": "Kanımca bu yaklaşım uzun vadede işe yaramaz.",
+   "ar": "في رأيي الطريقة دي مش هتنفع على المدى البعيد",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "tr-c1-day04-s14",
+   "fr": "Abartmadan söylüyorum, bu yılın en iyi projesi.",
+   "ar": "من غير مبالغة، ده أحسن مشروع في السنة",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "tr-c1-day04-s15",
+   "fr": "Doğrusunu söylemek gerekirse ben de tereddütlüyüm.",
+   "ar": "لو هقول الحقيقة، أنا كمان متردد",
+   "bytes": 24768
+  }
+ ]
+}
