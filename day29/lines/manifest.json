@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 29,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "tr-c1-day29-s01",
+   "fr": "Teknoloji, değerlerimizi dönüştürüyor.",
+   "ar": "التكنولوجيا بتحول قيمنا",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "tr-c1-day29-s02",
+   "fr": "Dijital uçurum toplumsal eşitsizliği derinleştiriyor.",
+   "ar": "الفجوة الرقمية بتعمق عدم المساواة المجتمعية",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "tr-c1-day29-s03",
+   "fr": "Yapay zekânın etik sınırları tartışılmalı.",
+   "ar": "لازم يتناقش الحدود الأخلاقية للذكاء الاصطناعي",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "tr-c1-day29-s04",
+   "fr": "Ekran süresi çocuk gelişimini etkiliyor.",
+   "ar": "وقت الشاشة بيأثر على نمو الأطفال",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "tr-c1-day29-s05",
+   "fr": "Veri mahremiyeti modern bir insan hakkıdır.",
+   "ar": "خصوصية البيانات حق إنساني عصري",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "tr-c1-day29-s06",
+   "fr": "Otomasyon işsizliği mi, yeni fırsatlar mı getirecek?",
+   "ar": "الأتمتة هتجيب بطالة ولا فرص جديدة؟",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "tr-c1-day29-s07",
+   "fr": "Teknoloji şirketlerinin gücü denetlenmeli.",
+   "ar": "قوة شركات التكنولوجيا لازم تتراقب",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "tr-c1-day29-s08",
+   "fr": "Dijital vatandaşlık eğitimi okullarda verilmeli.",
+   "ar": "لازم تتدرس المواطنة الرقمية في المدارس",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "tr-c1-day29-s09",
+   "fr": "Sosyal medya yalnızlığı artırıyor mu, azaltıyor mu?",
+   "ar": "السوشيال ميديا بتزود الوحدة ولا بتقللها؟",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "tr-c1-day29-s10",
+   "fr": "Biyometrik verilerin korunması hayati önemde.",
+   "ar": "حماية البيانات البيومترية أهمية حيوية",
+   "bytes": 24384
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "tr-c1-day29-s11",
+   "fr": "Teknoloji bağımlılığı klinik bir sorun hâline geldi.",
+   "ar": "إدمان التكنولوجيا بقى مشكلة سريرية",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "tr-c1-day29-s12",
+   "fr": "Siber güvenlik ulusal güvenliğin parçası.",
+   "ar": "الأمن السيبراني جزء من الأمن القومي",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "tr-c1-day29-s13",
+   "fr": "Dijital miras hukuki bir alan olarak doğuyor.",
+   "ar": "الميراث الرقمي بينشأ كمجال قانوني",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "tr-c1-day29-s14",
+   "fr": "Algoritmik adalet tartışmaları büyüyor.",
+   "ar": "نقاشات عدالة الخوارزميات بتكبر",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "tr-c1-day29-s15",
+   "fr": "İnsan kalabilmek teknoloji çağının en büyük mücadelesi.",
+   "ar": "إنك تفضل إنسان دي أكبر معركة في عصر التكنولوجيا",
+   "bytes": 30144
+  }
+ ]
+}
