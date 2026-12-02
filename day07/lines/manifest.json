@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 7,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "tr-c1-day07-s01",
+   "fr": "Makale, iklim değişikliğinin tarıma etkisini inceliyor.",
+   "ar": "المقالة بتدرس تأثير تغير المناخ على الزراعة",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "tr-c1-day07-s02",
+   "fr": "Araştırmada üç yüz katılımcının verileri kullanılmıştır.",
+   "ar": "البحث استخدم بيانات تلتمية مشارك",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "tr-c1-day07-s03",
+   "fr": "Bulgular, yöntemin etkili olduğunu göstermektedir.",
+   "ar": "النتايج بتوضح إن الطريقة فعالة",
+   "bytes": 24768
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "tr-c1-day07-s04",
+   "fr": "Yazar, sonuçların sınırlı olduğunu kabul ediyor.",
+   "ar": "الكاتب معترف إن النتايج محدودة",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "tr-c1-day07-s05",
+   "fr": "Çalışma, önceki araştırmalarla karşılaştırılmıştır.",
+   "ar": "الدراسة اتقارنت بالأبحاث السابقة",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "tr-c1-day07-s06",
+   "fr": "Veriler istatistiksel yöntemlerle analiz edilmiştir.",
+   "ar": "البيانات اتحللت بأساليب إحصائية",
+   "bytes": 28608
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "tr-c1-day07-s07",
+   "fr": "Özetle, teknolojinin eğitime katkısı tartışılmaz.",
+   "ar": "باختصار، مساهمة التكنولوجيا في التعليم مفيهاش شك",
+   "bytes": 30144
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "tr-c1-day07-s08",
+   "fr": "Araştırmanın örneklemi sadece üniversite öğrencilerinden oluşuyor.",
+   "ar": "عينة البحث من طلبة الجامعة بس",
+   "bytes": 34368
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "tr-c1-day07-s09",
+   "fr": "Sonuç bölümünde öneriler sıralanmaktadır.",
+   "ar": "قسم الخاتمة بيقدم اقتراحات",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "tr-c1-day07-s10",
+   "fr": "Bu bulgular, daha kapsamlı çalışmalara ihtiyaç olduğunu gösteriyor.",
+   "ar": "النتايج دي بتوضح إن محتاجين دراسات أشمل",
+   "bytes": 30528
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "tr-c1-day07-s11",
+   "fr": "Kaynakça, çalışmanın güvenilirliğini artırıyor.",
+   "ar": "قايمة المراجع بتزود مصداقية البحث",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "tr-c1-day07-s12",
+   "fr": "Yazar, konuya farklı bir perspektiften yaklaşıyor.",
+   "ar": "الكاتب بيبص للموضوع من زاوية مختلفة",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "tr-c1-day07-s13",
+   "fr": "Hipotez, elde edilen verilerle desteklenmiştir.",
+   "ar": "الفرضية اتدعمت بالبيانات المجمعة",
+   "bytes": 26304
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "tr-c1-day07-s14",
+   "fr": "Çalışmanın amacı, gençlerin okuma alışkanlığını ölçmektir.",
+   "ar": "هدف الدراسة قياس عادة القراية عند الشباب",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "tr-c1-day07-s15",
+   "fr": "Önemli olan, sonuçların uygulamaya geçirilebilmesidir.",
+   "ar": "المهم إن النتايج تقدر تتطبق عملي",
+   "bytes": 25344
+  }
+ ]
+}
